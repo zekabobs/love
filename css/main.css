@@ -57,7 +57,7 @@
     left: 0;
     width: 100%;
     height: 100vh;
-    background: linear-gradient(135deg, #528d2b 0%, #6cb33d 100%);  /* ← ВЕРНУЛИ ГРАДИЕНТ! */
+    background: linear-gradient(135deg, #79553D 0%, #755C48 100%);  /* ← ВЕРНУЛИ ГРАДИЕНТ! */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -172,7 +172,7 @@
     align-items: center;
     justify-content: center;
     font-size: 1.5rem;
-    box-shadow: 0 5px 20px rgba(107, 45, 92, 0.4);
+    box-shadow: 0 5px 20px rgba(255, 115, 0, 0.4);
     transition: all 0.3s ease;
 }
 
@@ -239,21 +239,21 @@
 
 /* ===== CSS VARIABLES ===== */
 :root {
-    /* Сиреневая палитра */
-    --color-primary: #528d2b;      
-    --color-primary-dark: #45771c;  
-    --color-primary-light: #71c43a;  
-    --color-secondary: #79b442;      
-    --color-accent: #F5F0F8;         
+    /* палитра */
+    --color-primary: #473325;      
+    --color-primary-dark: #4D220E;  
+    --color-primary-light: #bba392;  
+    --color-secondary: #271001;      
+    --color-accent: #f7f0f8;         
     --color-text: #3D3D3D;
-    --color-text-light: #7B7B7B;
+    --color-text-light: #2c2219;
     --color-white: #FFFFFF;
     --color-cream: #FCFAFD;
     
     /* Градиенты */
-    --gradient-primary: linear-gradient(135deg, #739e6f 0%, #b5f0bd 100%);
+    /*--gradient-primary: linear-gradient(135deg, #739e6f 0%, #b5f0bd 100%);
     --gradient-soft: linear-gradient(135deg, #528d2b 0%, #528d2b 100%);
-    
+    */
     /* Typography */
     --font-serif: 'Cormorant Garamond', Georgia, serif;
     --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -345,7 +345,7 @@ ul {
     left: 0;
     width: 100%;
     height: 100%;
-    background: #3de02e;  /* ← ЭТО ОСТАВЛЯЕМ! */
+    background: #79553D;  
     display: flex;
     align-items: center;
     justify-content: center;
@@ -523,7 +523,7 @@ ul {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(107, 45, 92, 0.05); /* Легкий фиолетовый оттенок */
+    background: rgba(107, 75, 45, 0.05); /* Легкий кор */
     pointer-events: none;
     z-index: 1;
 }
@@ -782,7 +782,7 @@ ul {
 /* ===== SCHEDULE ===== */
 .schedule {
     padding: var(--section-padding);
-    background: linear-gradient(135deg, #cae6c7 0%, #b9f1b1 100%);
+    background: linear-gradient(135deg, #C19A6B 0%, #8A6642 100%);
 }
 
 .timeline {
@@ -892,7 +892,7 @@ ul {
 
 .location-info {
     padding: 40px;
-    background: linear-gradient(135deg, #cae6c7 0%, #b9f1b1 100%);
+    background: linear-gradient(135deg, #C19A6B 0%, #8A6642 100%);
     border-radius: 20px;
 }
 
@@ -993,7 +993,7 @@ ul {
 /* ===== GALLERY ===== */
 .gallery {
     padding: var(--section-padding);
-    background: linear-gradient(135deg, #cae6c7 0%, #b9f1b1 100%);
+    background: linear-gradient(135deg, #C19A6B 0%, #8A6642 100%);
 }
 
 .gallery-grid {
@@ -1027,7 +1027,7 @@ ul {
     bottom: 0;
     left: 0;
     right: 0;
-    background: linear-gradient(to top, #009141, transparent);
+    background: linear-gradient(to top, #e2bd84, transparent);
     color: var(--color-white);
     padding: 30px 20px 20px;
     transform: translateY(100%);
@@ -1066,7 +1066,7 @@ ul {
 /* ===== DETAILS ===== */
 .details {
     padding: var(--section-padding);
-    background: linear-gradient(135deg, #cae6c7 0%, #b9f1b1 100%);
+    background: linear-gradient(135deg, #C19A6B 0%, #8A6642 100%);
     position: relative;
 }
 
@@ -1090,7 +1090,7 @@ ul {
 
 .details-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 40px;
 }
 
@@ -1173,15 +1173,15 @@ ul {
 }
 
 .contacts a {
-    color: #009141;
-    border-bottom: 1px dashed #1ff543;
+    color: #f88519;
+    border-bottom: 1px dashed #ffc698;
     font-weight: 600;
     transition: all 0.3s ease;
 }
 
 .contacts a:hover {
-    color: #399b21;
-    border-bottom-color: #4dfc5c;
+    color: #fc963d;
+    border-bottom-color: #ffd5a6;
 }
 /* ===== DRESS CODE ===== */
 /* ===== DRESS CODE ===== */
